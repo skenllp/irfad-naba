@@ -1,5 +1,5 @@
 /* ============================================================
-   Anjoom Irshad & Rinsha Pulikkal · Nikah & Sangeet Invitation
+   Anjoom Irshad & Rinsha Pulikkal · Wedding & Sangeet Invitation
    Pure HTML5 + CSS3 + Vanilla JS. No frameworks.
    Palette: Royal Ruby #850713 · Deep Burgundy #57050C ·
             Antique Gold #826C3F · Champagne Gold #C7A86A · Warm Ivory #F5EFE3
@@ -3223,8 +3223,8 @@ body.finale-particles .finale-fallback {
   margin-top: clamp(24px, 5vw, 40px)
 }
 
-/* Nikah · antique gold & ivory */
-.lux-card--nikah {
+/* Wedding · antique gold & ivory */
+.lux-card--wedding {
   background: linear-gradient(150deg, #F9F4E9, var(--ivory) 58%, var(--ivory-2));
   border: 1px solid var(--antique);
   box-shadow: 0 30px 70px -34px rgba(0, 0, 0, .7), inset 0 0 0 5px rgba(245, 239, 227, 1), inset 0 0 0 6px rgba(130, 108, 63, .35);
@@ -3232,50 +3232,50 @@ body.finale-particles .finale-fallback {
   -webkit-backdrop-filter: none
 }
 
-.lux-card--nikah::before,
-.lux-card--nikah::after {
+.lux-card--wedding::before,
+.lux-card--wedding::after {
   border-color: var(--antique)
 }
 
-.lux-card--nikah .lux-eyebrow {
+.lux-card--wedding .lux-eyebrow {
   color: var(--gold-dk);
   opacity: 1
 }
 
-.lux-card--nikah .lux-day {
+.lux-card--wedding .lux-day {
   color: var(--ruby)
 }
 
-.lux-card--nikah .lux-date {
+.lux-card--wedding .lux-date {
   color: var(--burgundy)
 }
 
-.lux-card--nikah .lux-k {
+.lux-card--wedding .lux-k {
   color: var(--gold-dk)
 }
 
-.lux-card--nikah .lux-k .ico {
+.lux-card--wedding .lux-k .ico {
   color: var(--antique)
 }
 
-.lux-card--nikah .lux-v {
+.lux-card--wedding .lux-v {
   color: var(--burgundy)
 }
 
-.lux-card--nikah .lux-note {
+.lux-card--wedding .lux-note {
   color: var(--ink-soft)
 }
 
-.lux-card--nikah .lux-card__rule {
+.lux-card--wedding .lux-card__rule {
   background: linear-gradient(90deg, transparent, rgba(130, 108, 63, .65), transparent)
 }
 
-.lux-card--nikah .btn--outline-gold {
+.lux-card--wedding .btn--outline-gold {
   border-color: var(--antique);
   color: var(--burgundy)
 }
 
-.lux-card--nikah .btn--outline-gold:hover {
+.lux-card--wedding .btn--outline-gold:hover {
   background: var(--antique);
   color: var(--ivory)
 }
@@ -3413,12 +3413,12 @@ body.finale-particles .finale-fallback {
 }
 
 @media (max-width: 720px) {
-  .lux-card--nikah,
+  .lux-card--wedding,
   .lux-card--sangeet {
     text-align: center
   }
 
-  .lux-card--nikah .lux-k,
+  .lux-card--wedding .lux-k,
   .lux-card--sangeet .lux-k {
     justify-content: center
   }
