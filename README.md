@@ -1,8 +1,8 @@
-# Irfad & Naba - Wedding
+# Irfad & Naba - Nikkah
 
 Static site (HTML + CSS + vanilla JS). Deploy the folder as-is on Vercel / Netlify / any static host.
 
-- Wedding: Monday 21 Dec 2026, 10:00 AM - Fora Castle Auditorium
+- Nikkah: Monday 21 Dec 2026, 10:00 AM - Fora Castle Auditorium
 
 ## Before going live
 1. In `index.html` change `og:url`, `og:image`, `twitter:image` (`./og.jpg`) to absolute URLs on your domain (WhatsApp prefers absolute).
